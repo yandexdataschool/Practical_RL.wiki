@@ -57,3 +57,5 @@ There are many ways you can contribute to the course, here's a few common ones
 - Translate assignments to different frameworks and versions (tensorflow, pytorch, rllab, py2/3 compatibility, etc) via pull-requests;
 - Answer questions and give advice in the chatroom if you happen to know the answer;
 - If (and only if) you genuinely believe the course is worth sharing, share it with other communities that you think may benefit from it.
+
+(there may or may not be a CONTRIBUTING.md file with more information)
