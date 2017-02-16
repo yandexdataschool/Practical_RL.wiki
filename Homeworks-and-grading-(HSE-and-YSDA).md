@@ -49,11 +49,11 @@ To get an A you're not required to submit every assignment. If you want to explo
 ### Grading table (base10)
 * 10(A+): >=80 points
 * 9(A): >=73 points
-* 8(B+): >=67 points
-* 7(B): >=60 points
-* 6(C+): >=50 points
-* 5(C): >=40 points
-* 4(C-): >=30 points
+* 8(A-): >=67 points
+* 7(B+): >=60 points
+* 6(B): >=50 points
+* 5(C+): >=40 points
+* 4(C): >=30 points
 
 ## Recommended trajectory
 
