@@ -14,5 +14,7 @@
   * Peculiar stuff: genetic algorithm on params of model, KNN-based decision making
 * Probably wanna rm +1 point for merely visualizing frozenlake next time we run this course
 * Add warning about frozenlake quality Vs t_max (Buslavyev Alexey)
-
+* about time limit for Taxi-v2
 #### Week1 - CEM
+* про time_limit = 200 в mountaincar
+* Например если у вас перцентиль 50%, при этом 90% игр упираются в t_max, reward=-10000, а 10% какие-то осмысленные, то важно, чтобы при сравнении с порогом использовалось ">", а не ">=", ибо иначе в обучение пойдут вообще все сессии.
