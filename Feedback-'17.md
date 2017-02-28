@@ -18,3 +18,8 @@
 #### Week1 - CEM
 * про time_limit = 200 в mountaincar
 * Например если у вас перцентиль 50%, при этом 90% игр упираются в t_max, reward=-10000, а 10% какие-то осмысленные, то важно, чтобы при сравнении с порогом использовалось ">", а не ">=", ибо иначе в обучение пойдут вообще все сессии.
+
+#### week1 - CEM
+
+* It may be a good idea to merge this with the previous lecture once we'll be trying to squeeze more material into the course
+* We were unable to get to PG slides in time
