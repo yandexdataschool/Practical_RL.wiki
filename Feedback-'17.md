@@ -23,3 +23,12 @@
 
 * It may be a good idea to merge this with the previous lecture once we'll be trying to squeeze more material into the course
 * We were unable to get to PG slides in time
+* __clarify MountainCar-v1 win criterion__ (that it's >= -180 )
+
+#### week2 - q-learning
+* Pacman GUI crashes xinit on some machines
+
+#### week3 - v-based
+* Add more lecture material :)
+
+
