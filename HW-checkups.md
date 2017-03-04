@@ -1,3 +1,7 @@
 Here we try to accumulate feedback on home assignments as well as good and bad examples.
 ## CEM
-1. Taxi-v1 vs Taxi-v2. One student proposed that Taxi-v1 has more easy states, where trip is priori shorter. This means, that Taxi-v1 on gym cannot be solved using local sessions.  
+1. Taxi-v1 vs Taxi-v2. One student proposed that Taxi-v1 has more easy states, where trip is a priori shorter. This means, that Taxi-v1 on gym cannot be solved using local sessions.  
+2. Marking criteria which you think you solved is surprisingly good idea.
+3. Good idea is continue learning a little bit, even if you matched the criteria. We sometimes give bonus points for high score
+4. Please, send jupyter notebooks with actual results in output.
+5. Include a gym submission link, if task implies so.
