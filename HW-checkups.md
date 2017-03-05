@@ -5,3 +5,6 @@ Here we try to accumulate feedback on home assignments as well as good and bad e
 3. Good idea is continue learning a little bit, even if you matched the criteria. We sometimes give bonus points for high score
 4. Please, send jupyter notebooks with actual results in output.
 5. Include a gym submission link, if task implies so.
+6. High grade on MountainCarContinuous might be overestimated
+
+### Good solutions
