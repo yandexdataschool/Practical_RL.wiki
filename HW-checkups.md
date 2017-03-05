@@ -8,3 +8,4 @@ Here we try to accumulate feedback on home assignments as well as good and bad e
 6. High grade on MountainCarContinuous might be overestimated
 
 ### Good solutions
+1. http://anytask.org/issue/41137
