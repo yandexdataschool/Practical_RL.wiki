@@ -26,7 +26,8 @@
 * __clarify MountainCar-v1 win criterion__ (that it's >= -180 )
 
 #### week2 - q-learning
-* Pacman GUI crashes xinit on some machines
+* Pacman GUI crashes xiAlex, [04.03.17 15:59]
+Привет. Запуск ./run_grid.sh из week2 падает с ошибкой вида «ImportError: No module named valueIterationAgents». В последней версии репозитория такого файла нет, и в описании домашки тоже не требуется его создать и заполнить. Я правильно понимаю, что на этой игре нам не нужно тестировать наш Q-learning?nit on some machines
 
 #### week3 - v-based
 * Add more lecture material :)
