@@ -11,3 +11,4 @@ Here we try to accumulate feedback on home assignments as well as good and bad e
 1. http://anytask.org/issue/41137
 2. http://anytask.org/issue/40731
 3. Env solved: http://anytask.org/issue/40783
+4. Table of contents: http://anytask.org/issue/42056
