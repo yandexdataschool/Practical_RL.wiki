@@ -8,19 +8,17 @@
 
 ## Syllabus
 
-#### Week0 - intro and genetic algorithms.
+#### week0 - intro and genetic algorithms.
 
 * The awesome part is that a lot of students went to great lengths beyond main assignment. 
   * Peculiar stuff: genetic algorithm on params of model, KNN-based decision making
 * Probably wanna rm +1 point for merely visualizing frozenlake next time we run this course
 * Add warning about frozenlake quality Vs t_max (Buslavyev Alexey)
 * about time limit for Taxi-v2
-#### Week1 - CEM
-* про time_limit = 200 в mountaincar
-* Например если у вас перцентиль 50%, при этом 90% игр упираются в t_max, reward=-10000, а 10% какие-то осмысленные, то важно, чтобы при сравнении с порогом использовалось ">", а не ">=", ибо иначе в обучение пойдут вообще все сессии.
 
 #### week1 - CEM
-
+* про time_limit = 200 в mountaincar
+* Например если у вас перцентиль 50%, при этом 90% игр упираются в t_max, reward=-10000, а 10% какие-то осмысленные, то важно, чтобы при сравнении с порогом использовалось ">", а не ">=", ибо иначе в обучение пойдут вообще все сессии.
 * It may be a good idea to merge this with the previous lecture once we'll be trying to squeeze more material into the course
 * We were unable to get to PG slides in time
 * __clarify MountainCar-v1 win criterion__ (that it's >= -180 )
