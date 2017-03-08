@@ -11,6 +11,11 @@ First thing you need to do is to register there. Just follow the [link above](ht
 
 Please select your actual group. Otherwise we'll need to re-score all your assignments to account for difference in deadlines. 
 
+# Default deadlines
+Deadlines for each assignment are set in 10 days from the corresponding seminar, unless explicitly specified otherwise.
+Assignments are added each week unless explicitly specified otherwise.
+
+
 # Grading
 
 The course grade depends entirely on points obtained mostly by completing homework assignments. __There will be no course exam at the end.__
