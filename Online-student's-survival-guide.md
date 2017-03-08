@@ -14,13 +14,13 @@ If you're "not sure" about some of them, it's most likely okay: you'll be able t
 ## Do i need to install something?
 Yes, the up-to-date instructions are listed [here](https://github.com/yandexdataschool/Practical_RL/issues/1). If you have any questions, please ask them in the same issue.
 
-For Windows users we recommend using docker (second option from that issue).
+For Windows users we recommend to use docker (using [this](https://github.com/yandexdataschool/Practical_RL/tree/master/docker) guide).
 
 ## How do I learn?
 
 Course materials are listed in the [syllabus](https://github.com/yandexdataschool/Practical_RL#syllabus). The materials themselves are in the ./week* folders, e.g. [week0](https://github.com/yandexdataschool/Practical_RL/tree/master/week0).
 
-In each week folder you will find course materials and description in the readme (see text below the files list). In general, you can get away with only watching what is tagged with __[main]__.
+In each week folder you will find course materials and description in the readme (see text below the files list). In general, you will find both video and reading versions of the same topics.
 
 Each week also contains homework description (usually the last paragraph). This section contains information on where to find seminar and homework assignments.
 
@@ -36,6 +36,7 @@ We are a small team and we couldn't possibly check up all homework submissions e
 
 ## What if I have questions about the course / problems in the assignments
 * We have a chat room where one of the instructors will appear every other day. Here's the button - [![Join the chat at https://gitter.im/yandexdataschool/Practical_RL](https://badges.gitter.im/yandexdataschool/CSC_deeplearning.svg)](https://gitter.im/yandexdataschool/Practical_RL?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge).
+* There's a great sub-reddit by Berkley's cs294
 * You can also ask questions about RL or even technical problems in reinforcement learning communities like this [OpenAI chat](https://gitter.im/openai/gym)
 * Technical questions concerning particular frameworks are usually resolved faster if asked in dedicated chats/forums of those frameworks themselves.
 
