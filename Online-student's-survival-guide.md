@@ -26,7 +26,7 @@ In __materials__ tab you will find both video and reading versions of the topics
 
 Each week also contains __homework description__ (usually the last paragraph). This section contains information on where to find seminar and homework assignments.
 
-## Will there be course certificate? / Can I submit notebooks for grading?
+## Will there be course certificates? / Can I submit notebooks for grading?
 
 Unfortunately, both answers are no. 
 
