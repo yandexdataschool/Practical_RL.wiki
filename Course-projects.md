@@ -10,21 +10,18 @@ Some possible projects are:
 
 In general, you are recommended to pick a project if you feel particularly fascinated by some project idea __or__ if you are really bored with normal assignments.
 
-In other words, course project is a great option if you're genuinely interested in some topic, not just going the way of least resistance
+In other words, course project is a great option if you're genuinely interested in some topic, not just going the way of least resistance.
 
-
-The best possible scenario is when you already have an idea in mind, awaiting the opportunity. Alternatively, we have a list of project examples you can choose from.
+The best possible scenario is when you already have an idea in mind, awaiting the opportunity. Alternatively, we have a list of [project examples](https://github.com/yandexdataschool/Practical_RL/wiki/Project-examles) you can choose from.
 
 ### Picking a project
 
-When you converge on the project idea, please do tell us about that and do so ASAP.
+When you chose or converged on the project idea, please tell us about that ASAP.
 Working on your projects in secret and suddenly approaching us with them a few days before course end is a bad practice.
-
-
 
 ### Project pipeline
 
-When you converged on the project idea, the work proceeds in milestones. You are awarded points by the end of every milestone.
+The work on the project is split into milestones(stages). You are awarded points by the end of every milestone.
 
 The first milestone is about reproducing some baseline or creating a minimal working prototype of your idea, depending on project complexity and contents.
 
