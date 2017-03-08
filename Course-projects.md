@@ -64,3 +64,10 @@ Teams are allowed but only as far as all teammates have a pre-determined role in
 * your team is building a neural translation model; one person optimizes the NN architecture, the other tries to reduce gradient variance
 
 If you feel a bit uneasy on the idea of taking on a course project, please don't be - feel free to ask us any questions you came up with.
+
+### Project-as-a-*
+
+It is perfectly legal to submit the same work as both your RL project and some other assignment, including
+* some stage of bachelor/master/PHD thesis
+* a project from a different course, as long as the other course allows that
+* anything, really. We're MIT-licensed after all.
