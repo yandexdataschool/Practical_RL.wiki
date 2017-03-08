@@ -20,9 +20,11 @@ For Windows users we recommend to use docker (using [this](https://github.com/ya
 
 Course materials are listed in the [syllabus](https://github.com/yandexdataschool/Practical_RL#syllabus). The materials themselves are in the ./week* folders, e.g. [week0](https://github.com/yandexdataschool/Practical_RL/tree/master/week0).
 
-In each week folder you will find course materials and description in the readme (see text below the files list). In general, you will find both video and reading versions of the same topics.
+In each week folder you will find course materials and assignment description in the readme (see text below the files list). 
 
-Each week also contains homework description (usually the last paragraph). This section contains information on where to find seminar and homework assignments.
+In __materials__ tab you will find both video and reading versions of the topics, required for the practical assignment and following weeks. There are usually some form of __bonus materials__, but you can safely ignore them unless you feel interested.
+
+Each week also contains __homework description__ (usually the last paragraph). This section contains information on where to find seminar and homework assignments.
 
 ## Will there be course certificate? / Can I submit notebooks for grading?
 
