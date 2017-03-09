@@ -16,3 +16,6 @@ Here we try to accumulate feedback on home assignments as well as good and bad e
 
 ### Future notes
 1. High grade on MountainCarContinuous might be overestimated
+2. 2.4 criteria was not solved, I think, it should be clarified and be judged more strictly
+3. 9+ score should be merged to main assignment
+4. Taxi-v1 should be removed 
