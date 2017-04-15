@@ -3,6 +3,10 @@ Here we (course staff) try to accumulate feedback on homework assignments as wel
 ## General
 - We really need some planning algos next time. And they better be early in the course.
 - Maybe bandits?
+- Think about automatic checker
+- Add some crash-course on Agentnet
+
+
 
 ## week0 (intro and genetic algos)
 - Students really dove into experiments
@@ -31,13 +35,15 @@ Future notes
 4. Taxi-v1 should be removed 
 
 ## week2
+1. Seminar was quite short +1 for merge
+
 
 ### Homeworks
 1. Solving mediumClassic is quite easy, maybe include to basic part?
 2. Maybe mediumGrid is 1st part, mediumClassic is 2nd part, big is bounuses
 3. Merge with HW3?
 
-## HW3 (more value-based methods)
+## week3 (more value-based methods)
 - на лекции нужно рассказать eligibility traces
 - нужно уточнить, что на cartpole нужен скор >200.
 - многие сделали офигенные визуализации
@@ -45,3 +51,25 @@ Future notes
 - n-step на задаче не даёт профита, а иногда и проигрывает.
 - в основном условия такие, когда побеждает e.v. sarsa, реже - qlearning
 - гумбель сделали (Астраханцев)
+
+## week3.5 (intro to DL)
+
+## week4 Approximate reinforcement learning
+
+## week5 Deep reinforcement learning
+
+## week6 Policy gradient methods
+
+## week6.5 RNN recap
+There are three possible parts:
+1. Char-level language modeling via lasagne layers
+2. Seq2seq
+3. Char-level language modeling via recurrence
+
+Maybe get rid of the first part?
+
+## week7 Partially observable MDPs
+As far as I know, lecture was too long
+
+## week 8 Machine translation
+
