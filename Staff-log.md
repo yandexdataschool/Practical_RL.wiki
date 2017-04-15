@@ -30,6 +30,13 @@ Future notes
 3. 9+ score should be merged to main assignment
 4. Taxi-v1 should be removed 
 
+## week2
+
+### Homeworks
+1. Solving mediumClassic is quite easy, maybe include to basic part?
+2. Maybe mediumGrid is 1st part, mediumClassic is 2nd part, big is bounuses
+3. Merge with HW3?
+
 ## HW3 (more value-based methods)
 - на лекции нужно рассказать eligibility traces
 - нужно уточнить, что на cartpole нужен скор >200.
