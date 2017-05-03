@@ -56,6 +56,10 @@ Future notes
 
 ## week4 Approximate reinforcement learning
 
+### Solutions
+1. Keras-rl http://anytask.org/issue/43951
+
+
 ## week5 Deep reinforcement learning
 
 ## week6 Policy gradient methods
