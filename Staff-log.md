@@ -65,6 +65,7 @@ Future notes
 
 ## week4 Approximate reinforcement learning
 1. mountaincar не учится ни у кого
+2. Why do we count mean over last 3? It's still unstable
 
 ### Additional criteria
 1. 3/5 for ~-100 on LL
