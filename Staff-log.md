@@ -37,6 +37,15 @@ Future notes
 ## week2
 1. Seminar was quite short +1 for merge
 
+### Critirea
++1 for each:
+
+1. For 100% on mediumGrid
+2. +0% on mediumGrid
+3. +30% 
+4. +60%
+5. +80%
+6. ~100%
 
 ### Homeworks
 1. Solving mediumClassic is quite easy, maybe include to basic part?
@@ -55,6 +64,9 @@ Future notes
 ## week3.5 (intro to DL)
 
 ## week4 Approximate reinforcement learning
+1. 3/5 for ~-100 on LL
+1. +2 for doom_health_gathering __(add strict scores)__
+
 
 ### Solutions
 1. Keras-rl http://anytask.org/issue/43951
