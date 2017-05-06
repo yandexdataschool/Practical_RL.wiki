@@ -64,8 +64,12 @@ Future notes
 ## week3.5 (intro to DL)
 
 ## week4 Approximate reinforcement learning
+1. mountaincar не учится ни у кого
+
+### Additional criteria
 1. 3/5 for ~-100 on LL
 1. +2 for doom_health_gathering __(add strict scores)__
+
 
 
 ### Solutions
