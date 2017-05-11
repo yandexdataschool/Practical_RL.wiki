@@ -93,6 +93,8 @@ Maybe get rid of the first part?
 
 Семплирование с температурой я бы оставил на каком-нибудь более содержательном примере.
 
+Понизить баллы за word-level, + доп баллы за h-softmax
+
 ## week7 Partially observable MDPs
 As far as I know, lecture was too long
 
