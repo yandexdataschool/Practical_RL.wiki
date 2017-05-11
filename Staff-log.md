@@ -89,6 +89,10 @@ There are three possible parts:
 
 Maybe get rid of the first part?
 
+Химию нужно заменять, нерепрезентативно.
+
+Семплирование с температурой я бы оставил на каком-нибудь более содержательном примере.
+
 ## week7 Partially observable MDPs
 As far as I know, lecture was too long
 
