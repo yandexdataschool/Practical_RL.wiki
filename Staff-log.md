@@ -61,6 +61,8 @@ Future notes
 - в основном условия такие, когда побеждает e.v. sarsa, реже - qlearning
 - гумбель сделали (Астраханцев)
 
+Использовать на следующей итерации http://anytask.org/issue/43475 
+
 ## week3.5 (intro to DL)
 
 ## week4 Approximate reinforcement learning
