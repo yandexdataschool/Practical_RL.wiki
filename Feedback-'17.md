@@ -5,6 +5,7 @@
 ## General bad stuff
 * Probably need to re-adjust score thresholds for grades based on current threshold.
 * Probably need to fix gym version at course staff to avoid broken assignments
+* Soft deadlines formula is too complcated
 
 ## Syllabus
 
