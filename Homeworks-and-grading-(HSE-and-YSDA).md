@@ -4,10 +4,9 @@ This course uses [Anytask](http://anytask.org/course/147) — a platform for sub
 | Group| Invite code |
 | --- | ----- |
 | HSE:                    | 1GCYUVh|
-| YDSA - Moscow on-site   | ZIyLkKb|
-| YDSA - remote           |  gN9fUAR|
 
-First thing you need to do is to register there. Just follow the [link above](http://anytask.org/course/147) and enter the appropriate code.
+
+First thing you need to do is to register there. Just follow the [link above](http://anytask.org/course/228) and enter the appropriate code.
 
 Please select your actual group. Otherwise we'll need to re-score all your assignments to account for difference in deadlines. 
 
@@ -29,10 +28,9 @@ A fully and correctly implemented assignment yields 10 points (sometimes more, d
 
 ## Lateness penalty
 Assignments are subject deadlines and will yield less points if submitted past deadline.
-In particular, submissions past deadline will be penalized by __int(2*np.log2(daysPastDeadline+1))__ points.
+In particular, submissions past deadline will be penalized by __-1__ point per day.
 
-E.g. if a homework would bring you 10 points before deadline, 3 days past due it's worth 6, in a week it becomes 4 points and so on.
-Technically, 10-point homework decays entirely 31 days past deadline, but you can still submit them if you want feedback. Homework can't yield negative amount of points, even if submitted 2 years past deadline.
+Homework can't yield negative amount of points, even if submitted 2 years past deadline.
 
 __Homeworks that got imperfect grade can (and should) be re-submitted with no additional lateness penalty.__
 
@@ -43,26 +41,12 @@ Yes, we know that <your_language/framework_name> is infinitely superior in all a
 
 ## Final grade
 
-The grading system was designed to allow you focus on assignments that you are really interested in. 
-To get an A you're not required to submit every assignment. If you want to explore deeper than required in any assignment, this will also yield you bonus points.
+__Final grade__ is a sum of points, divided by 10 and rounded down. You cannot have a mark above 10. 
 
-### Grading table (base5)
-* 5 (A): >=80 points
-* 4 (B): >=60 points
-* 3 (C): >= 40 points
-
-### Grading table (base10)
-* 10(A+): >=80 points
-* 9(A): >=73 points
-* 8(A-): >=67 points
-* 7(B+): >=60 points
-* 6(B): >=50 points
-* 5(C+): >=40 points
-* 4(C): >=30 points
 
 ## Recommended trajectory
 
-There will be 11 assignments worth 10 points (more if you go beyond basic part) and also an optional course project for ~40 points.
+There will be ~11 assignments worth 10 points (more if you go beyond basic part) and also an optional course project for ~40 points.
 
 It's ultimately your decision, but there are a few "recommended" course trajectories you may want to consider.
 
