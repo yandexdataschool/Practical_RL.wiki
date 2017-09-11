@@ -1,14 +1,13 @@
 # Homeworks
-This course uses [Anytask](http://anytask.org/course/147) — a platform for submitting homeworks. Below are the invite codes onto it.
+This course uses [Anytask](http://anytask.org/course/228) — a platform for submitting homeworks. Below are the invite codes onto it.
 
 | Group| Invite code |
 | --- | ----- |
-| HSE:                    | 1GCYUVh|
+| HSE:                    | lmQLmU3 |
 
 
 First thing you need to do is to register there. Just follow the [link above](http://anytask.org/course/228) and enter the appropriate code.
 
-Please select your actual group. Otherwise we'll need to re-score all your assignments to account for difference in deadlines. 
 
 # Default deadlines
 Deadlines for each assignment are set in 10 days from the corresponding seminar, unless explicitly specified otherwise.
