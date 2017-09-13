@@ -33,6 +33,8 @@ Homework can't yield negative amount of points, even if submitted 2 years past d
 
 __Homeworks that got imperfect grade can (and should) be re-submitted with no additional lateness penalty.__
 
+If you think that you have a special circumstances (like your grandmother's wedding) that prevented you from completing an assignment in time, ping course staff. We can cancel penalty for you.
+
 ## Frameworks
 One can use any languages/frameworks beyond the recommended one at his own risk.
 Srsly, if you’re not Andrej Karpathy or Volodymyr Mnih or something, at least consider the recommended way;
