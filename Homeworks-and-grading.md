@@ -37,9 +37,9 @@ If you think that you have a special circumstances (like your grandmother's wedd
 ## Resubmission  
 __Homeworks that got imperfect grade can be re-submitted__
 
-This privilege can be grated by a staff member responsible for checking the specific home assignment. 
+This privilege can be granted by a staff member responsible for checking the specific home assignment. 
 
-Generally, resubmission is available when there is a bug in your home assignment. It can be fixed and then sent back even after deadline. Otherwise, if a certain task isn't solved in the originally passed assignment, penalties will be applied as usual.   
+Generally, resubmission is available when there is a bug in your home assignment. It can be fixed and then sent back even after deadline. Otherwise, if a certain task isn't solved in the originally submitted assignment, penalties will be applied as usual.   
 
 
 
