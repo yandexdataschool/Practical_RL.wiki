@@ -34,10 +34,14 @@ Homework can't yield negative amount of points, even if submitted 2 years past d
 
 If you think that you have a special circumstances (like your grandmother's wedding) that prevented you from completing an assignment in time, ping course staff. We can cancel penalty for you.
 
-## Resubmition 
+## Resubmission  
 __Homeworks that got imperfect grade can be re-submitted__
 
-This privilege can be grated by a staff member who is checking a home assignment. 
+This privilege can be grated by a staff member responsible for checking the specific home assignment. 
+
+Generally, resubmission is available when there is a bug in your home assignment. It can be fixed and then sent back even after deadline. Otherwise, if a certain task isn't solved in the originally passed assignment, penalties will be applied as usual.   
+
+
 
 ## Cheating 
 Using code parts from either other students or from the internet is forbidden. Cheaters can be punished in various ways from zeroing out some parts of a specific assignment to unsatisfactory grade for the course.  
