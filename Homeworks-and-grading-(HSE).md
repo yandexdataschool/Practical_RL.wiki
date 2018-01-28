@@ -1,0 +1,1 @@
+Moved to [repo](https://github.com/yandexdataschool/Practical_RL/blob/master/GRADING.md)
