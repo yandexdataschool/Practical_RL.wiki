@@ -4,3 +4,4 @@ If you're an on-campus student (HSE / YSDA), the only meaningful page as of now 
 
 If you're an online learner, here are some [tips & tricks](https://github.com/yandexdataschool/Practical_RL/wiki/Online-student's-survival-guide) for your survival.
 
+Russian students may also want to participate / watch Pavel Shvechikov's [RL reading group](https://github.com/yandexdataschool/Practical_RL/wiki/RL-reading-group).
