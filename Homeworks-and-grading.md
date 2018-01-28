@@ -53,6 +53,6 @@ Yes, we know that <your_language/framework_name> is infinitely superior in all a
 
 ## Final grade
 
-__Final grade__ is a sum of points, divided by 20 and rounded down. You cannot have a mark above 10. 
+__Final grade__ is a sum of points, divided by 20 and rounded to nearest integer. You cannot have a mark above 10. 
 
 
