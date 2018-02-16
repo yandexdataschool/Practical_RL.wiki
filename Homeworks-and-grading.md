@@ -2,7 +2,6 @@
 # Homeworks
 This course uses Anytask — a platform for submitting homeworks. Below are the invite codes onto it.
 
-* 
 * **HSE** Anytask course is http://anytask.org/course/272, invite is `reHroOk`
 * **YSDA** Anytask course is http://anytask.org/course/273, invite is `IeLpW4a`
 
