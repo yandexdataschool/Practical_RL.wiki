@@ -2,19 +2,19 @@
 Here you may find some advice for online students from both YSDA and around the world.
 
 ## What do i need to know/have?
-The course assumes that you know 
+The course assumes that you know
 * algebra, calculus (vectors, matrices, basic integrals)
 * probability (Bayes theorem, expectation, variance)
 * optimization (gradient descent)
 * basic machine learning (linear models, decision trees)
-* coding (python, numpy, sklearn)
+* coding for data science (python, numpy, sklearn)
 
 If you're "not sure" about some of them, it's most likely okay: you'll be able to grasp the missing concepts as you go through the course.
 
 ## Do i need to install something?
 Yes, the up-to-date instructions are listed [here](https://github.com/yandexdataschool/Practical_RL/issues/1). If you have any questions, please ask them in the same issue.
 
-For Windows users we recommend to use docker (using [this](https://github.com/yandexdataschool/Practical_RL/tree/master/docker) guide).
+For Windows users we recommend using docker (using [this](https://github.com/yandexdataschool/Practical_RL/tree/master/docker) guide).
 
 ## How do I learn?
 
@@ -37,7 +37,7 @@ If a reinforcement learning agent objectively works and has great performance, n
 We are a small team and we couldn't possibly check up all homework submissions even if we quit sleeping for weeks. For this reason, we made homework grading as objective as we could so that you would know exactly how well you did
 
 ## What if I have questions about the course / problems in the assignments
-* We have a chat room where one of the instructors will appear every other day. Here's the button - [![Join the chat at https://gitter.im/yandexdataschool/Practical_RL](https://badges.gitter.im/yandexdataschool/CSC_deeplearning.svg)](https://gitter.im/yandexdataschool/Practical_RL?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge).
+* We have a chat room where one of the instructors will appear every other day (see readme). You can also create an issue on github.
 * There's a great sub-reddit by Berkley's cs294
 * You can also ask questions about RL or even technical problems in reinforcement learning communities like this [OpenAI chat](https://gitter.im/openai/gym)
 * Technical questions concerning particular frameworks are usually resolved faster if asked in dedicated chats/forums of those frameworks themselves.
