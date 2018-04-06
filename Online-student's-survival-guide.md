@@ -1,5 +1,5 @@
 
-Here you may find some advice for online students from both YSDA and around the world.
+Here you can find some advice for online students from both YSDA and around the world.
 
 ## What do i need to know/have?
 The course assumes that you know
