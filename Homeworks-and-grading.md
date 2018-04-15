@@ -54,5 +54,5 @@ Yes, we know that <your_language/framework_name> is infinitely superior in all a
 
 __Final grade__ is a sum of points, divided by 10 and rounded to nearest integer. You cannot have a mark above 10. 
 
-Marks in YSDA are obtained through mapping: [8, 9, 10]->5, [6, 7]->4, [4, 5]->3
+Marks in YSDA are obtained through mapping: [9, 10]->5, [6, 7, 8]->4, [4, 5]->3
 
