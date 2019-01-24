@@ -54,4 +54,4 @@ __Final grade__ is a sum of points, divided by 10 and rounded to nearest integer
 
 If you wanna get really technical, this formula was obtained under python3.5.2 on ubuntu x64 with Core i7-3687U CPU and no one trying to hack it :)
 
-Marks in YSDA are obtained through a mapping: [9, 10] -> 5, [6, 7, 8] -> 4, [4, 5] -> 3, [0, 1, 2, 3] -> 2
+Grades for YSDA are obtained through a mapping: [9, 10] -> 5, [6, 7, 8] -> 4, [4, 5] -> 3, [0, 1, 2, 3] -> 2
