@@ -16,43 +16,42 @@ Assignments are added each week unless explicitly specified otherwise.
 
 # Grading
 
-The course grade depends entirely on points obtained mostly by completing homework assignments. __There will be no course exam at the end.__
+The course grade is derived from the total of points obtained by completing seminars, homework assignments and optional projects. __There will be no course exam at the end.__
 
 Some assignment examples are “Implement value iteration algorithm for gridworld”, “Implement and optimize approximate crossentropy method with basic neural networks”, “Compare continuous RL approaches to bipedal robot walking problem”
 
-__All assignments have descriptions in ./week*/README.md files like [this](https://github.com/yandexdataschool/Practical_RL/blob/master/week0/README.md)__
+__All assignments have descriptions in ./week*/README.md__
 
 Almost all assignments will have a jupyter notebook handout and a “your code for X goes here” style problems.
-A fully and correctly implemented assignment yields 10 points (sometimes more, depending on the assignment). Doing something great on top of that yields bonus points.
+A fully and correctly implemented solution yields maximum points for that problem (sometimes more, depending on the assignment). Doing something great on top of that yields bonus points.
 
 ## Lateness penalty
 Assignments are subject deadlines and will yield less points if submitted past deadline.
-In particular, submissions past deadline will be penalized by __-0.5__ point per day.
+In particular, submissions past deadline will be penalized by __-10%__ of point worth per day to a total of -60% of points.
 
-Homework can't yield negative amount of points, even if submitted 2 years past deadline.
-
-If you think that you have a special circumstances (like your grandmother's wedding) that prevented you from completing an assignment in time, ping course staff. We can cancel penalty for you.
+If you think that you have special circumstances (medical/personal issues) that prevented you from completing an assignment in time, chat with course staff about that. We can delay lateness penalty for you.
 
 ## Resubmission  
-__Homeworks that got imperfect grade can be re-submitted__
+__Tasks that got imperfect grade can be re-submitted!__ This privilege can be granted by a staff member responsible for checking the specific home assignment. 
 
-This privilege can be granted by a staff member responsible for checking the specific home assignment. 
+Generally, resubmission is available if there is a bug in one of your task - and for that task only. It can be fixed and then sent back even after deadline. Otherwise, if a certain task isn't solved in the originally submitted assignment, any additional points you get for solving it are subject to lateness penalty.
 
-Generally, resubmission is available when there is a bug in your home assignment. It can be fixed and then sent back even after deadline. Otherwise, if a certain task isn't solved in the originally submitted assignment, penalties will be applied as usual.   
+## Reusing code
+Using code parts from other students or from the web is forbidden with one exception. One __can__ reuse code from other students / the internet to solve technical issues and auxiliary problems that are less than half of your original assignment. For instance, if your assignment is to implement policy gradient training for neural networks, it is __legal__ to reuse public code for one-hot encoding but __illegal__ to reuse code for policy gradient training from e.g. OpenAI baselines or someone else's solution.
 
-
-
-## Cheating 
-Using code parts from either other students or from the internet is forbidden. Cheaters can be punished in various ways from zeroing out some parts of a specific assignment to unsatisfactory grade for the course.  
+Cheaters will be punished in ways from zeroing out some parts of a specific assignment to unsatisfactory grade for the course for continued violations. There can also be ingenious punitive measures up to the imagination of course team. TL;DR do not cheat :)
 
 ## Frameworks
 One can use any languages/frameworks beyond the recommended one at his own risk.
-Srsly, if you’re not Andrej Karpathy or Volodymyr Mnih or something, at least consider the recommended way;
+But seriously, if you’re not Andrej Karpathy or Volodymyr Mnih or something, at least consider the recommended way;
 Yes, we know that <your_language/framework_name> is infinitely superior in all aspects. So what?
 
 ## Final grade
 
 __Final grade__ is a sum of points, divided by 10 and rounded to nearest integer. You cannot have a mark above 10. 
 
-Marks in YSDA are obtained through mapping: [9, 10]->5, [6, 7, 8]->4, [4, 5]->3
+```grade = min(10, max(0, round(float(points) / 10.0)))```
 
+If you wanna get really technical, this formula was obtained under python3.5.2 on ubuntu x64 with Core i7-3687U CPU and no one trying to hack it :)
+
+Marks in YSDA are obtained through a mapping: [9, 10] -> 5, [6, 7, 8] -> 4, [4, 5] -> 3, [0, 1, 2, 3] -> 2
