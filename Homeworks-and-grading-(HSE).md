@@ -1,1 +1,0 @@
-Moved to https://github.com/yandexdataschool/Practical_RL/wiki/Homeworks-and-grading
