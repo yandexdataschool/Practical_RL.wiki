@@ -32,3 +32,12 @@ sessions = joblib.Parallel(n_jobs)(joblib.delayed(generate_session)() for _ in r
 __CartPole-v0:__
 Sometimes, the default gym env has max reward (e.g. session length) is constrained by 200. To fix that try to do something like
 env = gym.make(‘CartPole-v0’).env 
+
+
+### no GLX on GPU nodes
+_Contributed by Sergey Kolesnikov_
+
+```GLXInfoException: pyglet requires an X server with GLX```
+Solution: re-install GPU drivers __without opengl__.
+https://github.com/openai/gym/issues/366
+https://davidsanwald.github.io/2016/11/13/building-tensorflow-with-gpu-support.html
