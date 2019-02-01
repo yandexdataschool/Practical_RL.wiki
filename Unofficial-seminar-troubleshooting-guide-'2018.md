@@ -41,3 +41,12 @@ _Contributed by Sergey Kolesnikov_
 Solution: re-install GPU drivers __without opengl__.
 https://github.com/openai/gym/issues/366
 https://davidsanwald.github.io/2016/11/13/building-tensorflow-with-gpu-support.html
+
+
+__Box2d swig fix__
+_Contributed by Sergey Kolesnikov_
+
+If you use old swig lib for LunarLander-v2, you may get an error. See this issue for solution:
+https://github.com/openai/gym/issues/100
+
+PS.Cause it was hard to find in notebook.
