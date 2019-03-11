@@ -46,12 +46,25 @@ One can use any languages/frameworks beyond the recommended one at his own risk.
 But seriously, if you’re not Andrej Karpathy or Volodymyr Mnih or something, at least consider the recommended way;
 Yes, we know that <your_language/framework_name> is infinitely superior in all aspects. So what?
 
-## Final grade
+## Final grade (YSDA)
+__Final grade__ depends on a sum of points, divided by 10 and rounded to nearest integer in [0, 10].
 
-__Final grade__ is a sum of points, divided by 10 and rounded to nearest integer. You cannot have a mark above 10. 
-
-```grade = min(10, max(0, round(float(points) / 10.0)))```
+```count = min(10, max(0, round(float(points) / 10.0)))```
 
 If you wanna get really technical, this formula was obtained under python3.5.2 on ubuntu x64 with Core i7-3687U CPU and no one trying to hack it :)
 
-Grades for YSDA are obtained through a mapping: [9, 10] -> 5, [6, 7, 8] -> 4, [4, 5] -> 3, [0, 1, 2, 3] -> 2
+__Grades__ are obtained from count through a mapping: [9, 10] -> 5, [6, 7, 8] -> 4, [4, 5] -> 3, [0, 1, 2, 3] -> 2
+
+## Final grade (HSE)
+
+HSE students have less assignments and therefore lower point totals. The final grade is computed directly from the number of points (__no rounding__).
+
+* points >= 80 -> grade 10
+* points >= 74 -> grade 9
+* points >= 67 -> grade 8
+* points >= 60 -> grade 7
+* points >= 50 -> grade 6
+* points >= 40 -> grade 5
+* points >= 30 -> grade 4
+
+__Note:__ HSE points are NOT rounded.
