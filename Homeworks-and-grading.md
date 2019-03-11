@@ -66,5 +66,3 @@ HSE students have less assignments and therefore lower point totals. The final g
 * points >= 50 -> grade 6
 * points >= 40 -> grade 5
 * points >= 30 -> grade 4
-
-__Note:__ HSE points are NOT rounded.
