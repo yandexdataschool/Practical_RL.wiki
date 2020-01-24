@@ -2,8 +2,8 @@
 # Homeworks
 This course uses Anytask — a platform for submitting homeworks. Below are the invite codes onto it.
 
-* **HSE** Anytask course is https://anytask.org/course/445, invite code: `gw3K0K2`
-* **YSDA** Anytask course is https://anytask.org/course/445, invite code: `G7YmKFL`
+* **HSE** Anytask course is https://anytask.org/course/610, invite code: `5hMb0Iy`
+* **YSDA** Anytask course is https://anytask.org/course/610, invite code: `JVhNMZn`
 
 
 First thing you need to do is to register there. Just follow the link to the course and enter the appropriate code.
