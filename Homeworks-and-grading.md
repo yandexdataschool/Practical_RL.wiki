@@ -59,10 +59,10 @@ __Grades__ are obtained from count through a mapping: [9, 10] -> 5, [6, 7, 8] ->
 
 HSE students have less assignments and therefore lower point totals. The final grade is computed directly from the number of points (__no rounding__).
 
-* points >= 80 -> grade 10
-* points >= 70 -> grade 9
-* points >= 60 -> grade 8
-* points >= 50 -> grade 7
-* points >= 40 -> grade 6
-* points >= 30 -> grade 5
-* points >= 20 -> grade 4
+* points >= 75 -> grade 10
+* points >= 65 -> grade 9
+* points >= 55 -> grade 8
+* points >= 45 -> grade 7
+* points >= 35 -> grade 6
+* points >= 25 -> grade 5
+* points >= 15 -> grade 4
