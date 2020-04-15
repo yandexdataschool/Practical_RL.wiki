@@ -13,4 +13,4 @@
     git branch -f coursera-deployed coursera && \
     git push origin coursera-deployed
     ```
-3.  Follow [this link](https://www.coursera.org/teach/practical-rl/content/edit/notebook/nqlp0/workspace) and click "Publish Workspace".
+3.  Follow [this link](https://www.coursera.org/teach/practical-rl/Ni9w_INfEeetQwoqGsZceA/content/edit/notebook/nqlp0/workspace) and click "Publish Workspace".
